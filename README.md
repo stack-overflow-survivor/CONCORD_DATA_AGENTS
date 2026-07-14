@@ -11,6 +11,8 @@ pinned: false
 
 # Concord Data Agents — Legacy System Interoperability Engine
 
+**[View the project landing page](docs/index.html)** (enable GitHub Pages on this repo to host it live — see below) &middot; **[Live interactive demo](https://huggingface.co/spaces/Darkweb007/CONCORD_DATA_AGENTS)**
+
 **Portfolio project 3 of 5** — a demo response to the "garbage data" problem
 insurance and healthcare giants like UnitedHealth Group face: decades-old
 mainframe tables with no documentation, inconsistent formats, and mixed
@@ -103,3 +105,7 @@ legacy-etl-agents/
 | Fixed cleaning-rule dispatch table | Fine-tuned 7B/8B model generating per-column cleaning code, validated before execution |
 | `quality_metrics.py` | MLflow or Weights & Biases tracking data-quality metrics over time, across pipeline runs |
 | Single CSV input | Direct connection to legacy SQL/mainframe/COBOL sources, with Agent 1 scanning live schemas |
+
+## Project landing page
+
+`docs/index.html` is a standalone, single-file static landing page (no build step) summarizing the project's results, method, and findings. To host it live on GitHub Pages: repo **Settings → Pages → Source: Deploy from a branch → Branch: main, folder: /docs → Save**. It'll be live within a minute or two at `https://data-geek-astronomy.github.io/CONCORD_DATA_AGENTS/`.
