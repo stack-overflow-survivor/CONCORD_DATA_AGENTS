@@ -6,6 +6,8 @@ uniqueness (for identifier columns), and validity against the type Agent 1
 inferred, before and after cleaning, so the improvement is directly
 measurable rather than just asserted.
 """
+
+from __future__ import annotations
 from dataclasses import dataclass
 
 import pandas as pd

@@ -13,6 +13,8 @@ generate the transform code per column, validated before execution. Here
 the transforms are deterministic Python functions -- same architecture,
 zero GPU required to run the demo.)
 """
+
+from __future__ import annotations
 import re
 from dataclasses import dataclass
 

@@ -9,6 +9,8 @@ architecture brief's multi-agent design (LangGraph/CrewAI in production;
 plain sequential Python objects here to keep the demo dependency-free while
 preserving the same two-agent handoff).
 """
+
+from __future__ import annotations
 import re
 from dataclasses import dataclass, field
 

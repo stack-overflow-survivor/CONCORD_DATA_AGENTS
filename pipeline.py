@@ -12,6 +12,8 @@ Orchestrates the two-agent pipeline:
         v
     quality_metrics.score_raw() / score_cleaned()  -- before/after data-quality dashboard
 """
+
+from __future__ import annotations
 from dataclasses import dataclass
 
 import pandas as pd
