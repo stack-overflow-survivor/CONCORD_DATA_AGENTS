@@ -1,15 +1,3 @@
----
-title: CONCORD DATA AGENTS
-emoji: 🧬
-colorFrom: green
-colorTo: blue
-sdk: streamlit
-sdk_version: "1.38.0"
-python_version: "3.10"
-app_file: app.py
-pinned: false
----
-
 # Concord Data Agents
 
 Two agent pipeline that scans legacy claims tables, cleans messy fields, and scores data quality.
